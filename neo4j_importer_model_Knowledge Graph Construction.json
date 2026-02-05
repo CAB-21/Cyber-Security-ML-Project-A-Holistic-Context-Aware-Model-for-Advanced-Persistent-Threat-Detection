@@ -1,0 +1,632 @@
+{
+  "version": "3.0.0",
+  "visualisation": {
+    "nodes": [
+      {
+        "id": "n:1",
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n:2",
+        "position": {
+          "x": 0,
+          "y": 300
+        }
+      },
+      {
+        "id": "n:3",
+        "position": {
+          "x": 300,
+          "y": 0
+        }
+      },
+      {
+        "id": "n:4",
+        "position": {
+          "x": 320.56949013157896,
+          "y": 467.7014802631579
+        }
+      },
+      {
+        "id": "n:5",
+        "position": {
+          "x": 467.7014802631579,
+          "y": 245.93955592105263
+        }
+      }
+    ]
+  },
+  "dataModel": {
+    "version": "3.0.0",
+    "graphSchemaRepresentation": {
+      "graphSchema": {
+        "constraints": [
+          {
+            "$id": "c:1",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "event_uid_Event_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:1"
+            },
+            "properties": [
+              {
+                "$ref": "#p:1"
+              }
+            ]
+          },
+          {
+            "$id": "c:2",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "user_id_User_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:2"
+            },
+            "properties": [
+              {
+                "$ref": "#p:9"
+              }
+            ]
+          },
+          {
+            "$id": "c:3",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "host_id_Host_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:3"
+            },
+            "properties": [
+              {
+                "$ref": "#p:10"
+              }
+            ]
+          },
+          {
+            "$id": "c:4",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "process_name_Process_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:4"
+            },
+            "properties": [
+              {
+                "$ref": "#p:11"
+              }
+            ]
+          },
+          {
+            "$id": "c:5",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "external_id_External_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:5"
+            },
+            "properties": [
+              {
+                "$ref": "#p:12"
+              }
+            ]
+          }
+        ],
+        "indexes": [],
+        "nodeLabels": [
+          {
+            "$id": "nl:1",
+            "properties": [
+              {
+                "$id": "p:1",
+                "nullable": true,
+                "token": "event_uid",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:2",
+                "nullable": true,
+                "token": "Time",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:3",
+                "nullable": true,
+                "token": "EventID",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:4",
+                "nullable": true,
+                "token": "LogonType",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:5",
+                "nullable": true,
+                "token": "PCA_1",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:6",
+                "nullable": true,
+                "token": "PCA_2",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:7",
+                "nullable": true,
+                "token": "PCA_3",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:8",
+                "nullable": true,
+                "token": "Label",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:18",
+                "nullable": true,
+                "token": "process_risk_score",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:19",
+                "nullable": true,
+                "token": "privilege_event",
+                "type": {
+                  "type": "integer"
+                }
+              }
+            ],
+            "token": "Event"
+          },
+          {
+            "$id": "nl:2",
+            "properties": [
+              {
+                "$id": "p:9",
+                "nullable": true,
+                "token": "user_id",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "User"
+          },
+          {
+            "$id": "nl:3",
+            "properties": [
+              {
+                "$id": "p:10",
+                "nullable": true,
+                "token": "host_id",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Host"
+          },
+          {
+            "$id": "nl:4",
+            "properties": [
+              {
+                "$id": "p:11",
+                "nullable": true,
+                "token": "process_name",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Process"
+          },
+          {
+            "$id": "nl:5",
+            "properties": [
+              {
+                "$id": "p:12",
+                "nullable": true,
+                "token": "external_id",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "External"
+          }
+        ],
+        "nodeObjectTypes": [
+          {
+            "$id": "n:1",
+            "labels": [
+              {
+                "$ref": "#nl:1"
+              }
+            ]
+          },
+          {
+            "$id": "n:2",
+            "labels": [
+              {
+                "$ref": "#nl:2"
+              }
+            ]
+          },
+          {
+            "$id": "n:3",
+            "labels": [
+              {
+                "$ref": "#nl:3"
+              }
+            ]
+          },
+          {
+            "$id": "n:4",
+            "labels": [
+              {
+                "$ref": "#nl:4"
+              }
+            ]
+          },
+          {
+            "$id": "n:5",
+            "labels": [
+              {
+                "$ref": "#nl:5"
+              }
+            ]
+          }
+        ],
+        "relationshipObjectTypes": [
+          {
+            "$id": "r:1",
+            "from": {
+              "$ref": "#n:2"
+            },
+            "to": {
+              "$ref": "#n:1"
+            },
+            "type": {
+              "$ref": "#rt:1"
+            }
+          },
+          {
+            "$id": "r:2",
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:3"
+            },
+            "type": {
+              "$ref": "#rt:2"
+            }
+          },
+          {
+            "$id": "r:3",
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:4"
+            },
+            "type": {
+              "$ref": "#rt:3"
+            }
+          },
+          {
+            "$id": "r:4",
+            "from": {
+              "$ref": "#n:3"
+            },
+            "to": {
+              "$ref": "#n:3"
+            },
+            "type": {
+              "$ref": "#rt:4"
+            }
+          },
+          {
+            "$id": "r:5",
+            "from": {
+              "$ref": "#n:3"
+            },
+            "to": {
+              "$ref": "#n:5"
+            },
+            "type": {
+              "$ref": "#rt:5"
+            }
+          }
+        ],
+        "relationshipTypes": [
+          {
+            "$id": "rt:1",
+            "properties": [],
+            "token": "TRIGGERED"
+          },
+          {
+            "$id": "rt:2",
+            "properties": [],
+            "token": "ON_HOST"
+          },
+          {
+            "$id": "rt:3",
+            "properties": [],
+            "token": "EXECUTES"
+          },
+          {
+            "$id": "rt:4",
+            "properties": [
+              {
+                "$id": "p:15",
+                "nullable": true,
+                "token": "EventUID",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:16",
+                "nullable": true,
+                "token": "RawSrcBytes",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:17",
+                "nullable": true,
+                "token": "RawDstBytes",
+                "type": {
+                  "type": "integer"
+                }
+              }
+            ],
+            "token": "CONNECTS"
+          },
+          {
+            "$id": "rt:5",
+            "properties": [
+              {
+                "$id": "p:13",
+                "nullable": true,
+                "token": "RawSrcBytes",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:14",
+                "nullable": true,
+                "token": "RawDstBytes",
+                "type": {
+                  "type": "integer"
+                }
+              }
+            ],
+            "token": "CONNECTS_EXTERNAL"
+          }
+        ]
+      },
+      "version": "1.0.0"
+    },
+    "graphSchemaExtensionsRepresentation": {
+      "nodeKeyProperties": [
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:1"
+            }
+          ],
+          "node": {
+            "$ref": "#n:1"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:9"
+            }
+          ],
+          "node": {
+            "$ref": "#n:2"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:10"
+            }
+          ],
+          "node": {
+            "$ref": "#n:3"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:11"
+            }
+          ],
+          "node": {
+            "$ref": "#n:4"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:12"
+            }
+          ],
+          "node": {
+            "$ref": "#n:5"
+          }
+        }
+      ]
+    },
+    "graphMappingRepresentation": {
+      "dataSourceSchema": {
+        "tableSchemas": [
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "Time",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "2024-01-01 00:00:00"
+              },
+              {
+                "name": "SrcHost",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Host_39"
+              },
+              {
+                "name": "DstHost",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Host_31"
+              },
+              {
+                "name": "EventID",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "4689"
+              },
+              {
+                "name": "LogonType",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "2"
+              },
+              {
+                "name": "ProcessName",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "wmic.exe"
+              },
+              {
+                "name": "ProcessRiskScore",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "1.16260793"
+              },
+              {
+                "name": "PCA_1",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "-0.728773395"
+              },
+              {
+                "name": "PCA_2",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "0.137036329"
+              },
+              {
+                "name": "PCA_3",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "0.960745991"
+              },
+              {
+                "name": "Label",
+                "recommendedType": {
+                  "type": "boolean"
+                },
+                "sample": "0"
+              },
+              {
+                "name": "User",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "User_48"
+              },
+              {
+                "name": "ExternalFlag",
+                "recommendedType": {
+                  "type": "boolean"
+                },
+                "sample": "0"
+              },
+              {
+                "name": "RawSrcBytes",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "2631"
+              },
+              {
+                "name": "RawDstBytes",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1307"
+              },
+              {
+                "name": "PrivilegeEvent",
+                "recommendedType": {
+                  "type": "boolean"
+                },
+                "sample": "0"
+              }
+            ],
+            "name": "unified_lanl_extended_apt_dataset.csv"
+          }
+        ],
+        "type": "local"
+      },
+      "nodeMappings": [
+        {
+          "node": {
+            "$ref": "#n:1"
+          },
+          "propertyMappings": [],
+          "tableName": "unified_lanl_extended_apt_dataset.csv"
+        }
+      ],
+      "relationshipMappings": []
+    },
+    "configurations": {
+      "idsToIgnore": []
+    }
+  }
+}

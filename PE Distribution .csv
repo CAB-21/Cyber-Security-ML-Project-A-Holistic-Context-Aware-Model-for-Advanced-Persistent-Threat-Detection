@@ -1,0 +1,2 @@
+min(e.process_risk_score),avg(e.process_risk_score),max(e.process_risk_score)
+-1.042792164,-1.439999799089653e-10,1.16260793
