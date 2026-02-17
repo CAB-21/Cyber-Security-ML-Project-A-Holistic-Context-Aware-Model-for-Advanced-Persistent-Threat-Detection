@@ -52,9 +52,13 @@ Attack Patterns and APT Behaviors Observed
 Using graph queries, I verified multiple APT-style behaviors, including:
 
 •	APT – 1 Lateral movement via repeated internal host-to-host connections.
+
 •	APT – 2 Privilege escalation
+
 •	APT – 3 Data exfiltration patterns based on asymmetric outbound traffic
+
 •	APT – 4 Botnet and beaconing behavior through low-volume, repeated external connections
+
 •	APT – 5 Command-and-control indicators via persistent host–external communication
 
 Temporal Sequence Extraction
